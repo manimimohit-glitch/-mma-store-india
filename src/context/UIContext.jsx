@@ -10,6 +10,13 @@ export const UIProvider = ({ children }) => {
   const [isGymModalOpen, setIsGymModalOpen] = useState(false);
   const [quickViewProduct, setQuickViewProduct] = useState(null);
   const [orderSuccessData, setOrderSuccessData] = useState(null);
+
+  // Alias functions for backward compatibility
+  const closeCart = () => setIsCartOpen(false);
+  const closeSearch = () => setIsSearchOpen(false);
+  const closeSizeCalc = () => setIsSizeCalcOpen(false);
+  const closeCheckout = () => setIsCheckoutOpen(false);
+  const closeGymModal = () => setIsGymModalOpen(false);
   
   // Navigation & Category Filters
   const [activeCategory, setActiveCategory] = useState('all');
@@ -73,14 +80,19 @@ export const UIProvider = ({ children }) => {
       value={{
         isCartOpen,
         setIsCartOpen,
+        closeCart,
         isSearchOpen,
         setIsSearchOpen,
+        closeSearch,
         isSizeCalcOpen,
         setIsSizeCalcOpen,
+        closeSizeCalc,
         isCheckoutOpen,
         setIsCheckoutOpen,
+        closeCheckout,
         isGymModalOpen,
         setIsGymModalOpen,
+        closeGymModal,
         quickViewProduct,
         openQuickView,
         closeQuickView,
@@ -96,6 +108,7 @@ export const UIProvider = ({ children }) => {
         setSelectedBeltRank,
         activeView,
         setActiveView,
+        setCurrentView: setActiveView,
         navigateToCategory,
         navigateToFighter,
         navigateToView,
