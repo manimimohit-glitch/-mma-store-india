@@ -20,8 +20,6 @@ import { formatINR, generateWhatsAppLink } from '../../utils/formatters';
 export const CartDrawer = () => {
   const {
     cartItems,
-    isCartOpen,
-    setIsCartOpen,
     totalItemsCount,
     subtotal,
     discountAmount,
@@ -38,7 +36,7 @@ export const CartDrawer = () => {
     FREE_SHIPPING_THRESHOLD,
   } = useCart();
 
-  const { setIsCheckoutOpen, setCurrentView } = useUI();
+  const { isCartOpen, setIsCartOpen, setIsCheckoutOpen, setCurrentView } = useUI();
   const [couponInput, setCouponInput] = useState('');
   const [couponFeedback, setCouponFeedback] = useState(null);
 
