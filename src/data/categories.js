@@ -14,7 +14,7 @@ export const CATEGORIES = [
     icon: "ShieldAlert",
     count: 8,
     description: "Tribute fight shorts & apparel inspired by world champions.",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-17-scaled.png",
+    image: "/images/categories/fighter-collection.png",
   },
   {
     id: "rashguards",
@@ -23,7 +23,7 @@ export const CATEGORIES = [
     icon: "Layers",
     count: 4,
     description: "4-way hyper-stretch IBJJF & MMA compression rashguards.",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3231.jpg",
+    image: "/images/categories/rashguards.jpg",
   },
   {
     id: "mma-shorts",
@@ -32,7 +32,7 @@ export const CATEGORIES = [
     icon: "Zap",
     count: 8,
     description: "Side-split ripstop fight shorts and competition trunks.",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-16-scaled.png",
+    image: "/images/categories/mma-shorts.png",
   },
   {
     id: "fight-night-kits",
@@ -41,7 +41,7 @@ export const CATEGORIES = [
     icon: "Award",
     count: 4,
     description: "Official walkout zip jackets, podium hoodies, and fight sets.",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_0805.jpg",
+    image: "/images/categories/fight-night-kits.jpg",
   },
   {
     id: "training-apparel",
@@ -50,7 +50,7 @@ export const CATEGORIES = [
     icon: "Dumbbell",
     count: 3,
     description: "Heavyweight 240 GSM combat graphic tees and gym wear.",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-18-scaled.png",
+    image: "/images/categories/training-apparel.png",
   }
 ];
 
@@ -62,7 +62,7 @@ export const FIGHTERS = [
     division: "Heavyweight Champion",
     quote: "Unbroken, undefeated. The undisputed standard.",
     badge: "GOAT Series",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_8147.jpg",
+    image: "/images/categories/jon-jones.jpg",
   },
   {
     id: "islam-makhachev",
@@ -71,7 +71,7 @@ export const FIGHTERS = [
     division: "Lightweight Champion",
     quote: "Dagestan wrestling and ground & pound supremacy.",
     badge: "P4P #1",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/47F2F46A-1C69-41BD-83DF-BE0B1D45CAC2-2-1-scaled-e1783942365374.jpg",
+    image: "/images/categories/islam.jpg",
   },
   {
     id: "alex-pereira",
@@ -80,7 +80,7 @@ export const FIGHTERS = [
     division: "Light Heavyweight & Middleweight Champion",
     quote: "CHAMA. Built for stone-cold striking.",
     badge: "2-Division Champ",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/06/ChatGPT-Image-Jun-12-2026-02_47_27-PM.png",
+    image: "/images/categories/alex-pereira.png",
   },
   {
     id: "khamzat-chimaev",
@@ -89,7 +89,7 @@ export const FIGHTERS = [
     division: "Middleweight / Welterweight",
     quote: "I smash everybody. SMESH energy.",
     badge: "Undefeated",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7781.jpg",
+    image: "/images/categories/khamzat.jpg",
   },
   {
     id: "merab-dvalishvili",
@@ -98,7 +98,7 @@ export const FIGHTERS = [
     division: "Bantamweight Champion",
     quote: "Endless cardio, continuous takedowns.",
     badge: "UFC Champion",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_5694.jpg",
+    image: "/images/categories/merab.jpg",
   },
   {
     id: "max-holloway",
@@ -107,7 +107,7 @@ export const FIGHTERS = [
     division: "BMF & Featherweight Champion",
     quote: "To be the best, you have to beat the best.",
     badge: "BMF Champion",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7776.jpg",
+    image: "/images/categories/max.jpg",
   },
   {
     id: "alexandre-pantoja",
@@ -116,7 +116,7 @@ export const FIGHTERS = [
     division: "Flyweight Champion",
     quote: "Non-stop aggression and championship pace.",
     badge: "Flyweight King",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7966.jpg",
+    image: "/images/categories/pantoja.jpg",
   },
   {
     id: "ilia-topuria",
@@ -125,7 +125,7 @@ export const FIGHTERS = [
     division: "Featherweight Champion",
     quote: "Precision and power inside the Octagon.",
     badge: "UFC Champion",
-    image: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7780.jpg",
+    image: "/images/categories/ilia.jpg",
   }
 ];
 

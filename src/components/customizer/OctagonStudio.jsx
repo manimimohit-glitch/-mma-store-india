@@ -21,32 +21,32 @@ const GEAR_TYPES = [
     name: 'Custom MMA Fight Shorts',
     price: 1300,
     icon: Shield,
-    frontImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/D4B9B050-2065-4AA1-8080-7ADC56D034E1.jpg",
-    backImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1447.jpg"
+    frontImage: "/images/products/adrenaline-shorts-front.jpg",
+    backImage: "/images/products/adrenaline-shorts-back.jpg"
   },
   {
     id: 'rashguard-long',
     name: 'Custom Long Sleeve Rashguard',
     price: 1300,
     icon: Layers,
-    frontImage: "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3231.jpg",
-    backImage: "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3222.jpg"
+    frontImage: "/images/products/rashguard-black-front.jpg",
+    backImage: "/images/products/rashguard-black-back.jpg"
   },
   {
     id: 'walkout-tee',
     name: 'Custom Walkout T-Shirt',
     price: 899,
     icon: Award,
-    frontImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1449-2.jpg",
-    backImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1447-2.jpg"
+    frontImage: "/images/products/fusion-front.jpg",
+    backImage: "/images/products/fusion-back.jpg"
   },
   {
     id: 'walkout-jacket',
     name: 'Custom Podium Walkout Jacket',
     price: 2199,
     icon: Award,
-    frontImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1048.jpg",
-    backImage: "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1043.jpg"
+    frontImage: "/images/products/adrenaline-jacket-front.jpg",
+    backImage: "/images/products/adrenaline-jacket-back.jpg"
   },
 ];
 

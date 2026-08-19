@@ -23,28 +23,28 @@ export const AthleteWall = () => {
       athlete: "Combat Training Camp",
       discipline: "Sparring & Padwork Sessions",
       gear: "Training Rashguard & Fight Shorts",
-      image: "https://mmastoreindia.com/wp-content/uploads/2026/06/Muay-Thai-gear-MSM-FIGHT-SHOP-on-Instagram_-Both-Locations-open-today-from-11-to-6_30pm_-Check-out-all-the-cool-swag-in-stock-msmfightshop-fightshop-coachinggear-e1781259553989.jpeg",
+      image: "/images/hero/athlete-1.jpeg",
       caption: "Real fight gear tested under heavy sparring and pad sessions."
     },
     {
       athlete: "Team MMA India",
       discipline: "Competition Fight Squad",
       gear: "Adrenaline Fight Shorts & Jackets",
-      image: "https://mmastoreindia.com/wp-content/uploads/2026/06/out-side-try-this-e1781260688630.jpeg",
+      image: "/images/hero/athlete-2.jpeg",
       caption: "Fighters equipped with MMA Store India official walkout apparel."
     },
     {
       athlete: "No-Gi Grappling & Wrestling",
       discipline: "BJJ & Wrestling Academy",
       gear: "Training Rashguard (Black)",
-      image: "https://mmastoreindia.com/wp-content/uploads/2026/06/download-13-e1781260162794.jpeg",
+      image: "/images/hero/athlete-3.jpeg",
       caption: "Daily mat grinds with 4-way stretch tear-resistant compression gear."
     },
     {
       athlete: "Custom Gym Squad",
       discipline: "MMA Fight Club",
       gear: "Champions Walkout Tees & Shorts",
-      image: "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_2146-scaled.jpg",
+      image: "/images/hero/athlete-4.jpg",
       caption: "Full customized sublimation fight kits delivered across India."
     }
   ];

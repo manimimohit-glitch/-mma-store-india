@@ -20,7 +20,7 @@ const HERO_SLIDES = [
     title: 'BUILT FOR BATTLE.',
     highlight: 'MADE FOR CHAMPIONS.',
     description: 'Tournament-grade 4-way stretch fight shorts, compression rashguards, and custom fight night kits engineered in Meerut for fighters across India.',
-    image: 'https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-17-scaled.png',
+    image: '/images/hero/hero-1.png',
     badge: 'UFC & BJJ Grade',
     primaryCta: { label: 'Shop All Fightwear', category: 'all' },
     secondaryCta: { label: 'Custom Gear Studio', view: 'octagon-studio' },
@@ -28,7 +28,7 @@ const HERO_SLIDES = [
       name: 'Jon Jones Signature Shorts',
       price: '₹1,300',
       rating: '4.9 ★ (142 reviews)',
-      img: 'https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_8147.jpg'
+      img: '/images/hero/featured-jon-jones.jpg'
     }
   },
   {
@@ -37,7 +37,7 @@ const HERO_SLIDES = [
     title: 'ZERO FRICTION.',
     highlight: 'MAXIMUM COMPRESSION.',
     description: '240 GSM high-density poly-elastane engineered for daily tatami mat grinds, No-Gi grappling scrambles, and high-pace sparring.',
-    image: 'https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-16-scaled.png',
+    image: '/images/hero/hero-2.png',
     badge: 'IBJJF Compliant',
     primaryCta: { label: 'Explore Rashguards', category: 'rashguards' },
     secondaryCta: { label: 'View MMA Shorts', category: 'mma-shorts' },
@@ -45,7 +45,7 @@ const HERO_SLIDES = [
       name: 'Training Rashguard (Black)',
       price: '₹1,300',
       rating: '4.97 ★ (380 reviews)',
-      img: 'https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3231.jpg'
+      img: '/images/hero/featured-rashguard.jpg'
     }
   },
   {
@@ -54,7 +54,7 @@ const HERO_SLIDES = [
     title: 'P4P KINGDOM.',
     highlight: 'DAGSETAN & CHAMA SERIES.',
     description: 'Official tribute fight shorts dedicated to Islam Makhachev, Alex Pereira, Khamzat Chimaev, and Merab Dvalishvili.',
-    image: 'https://mmastoreindia.com/wp-content/uploads/2026/06/TWM-banners-18-scaled.png',
+    image: '/images/hero/hero-3.png',
     badge: 'Limited Edition',
     primaryCta: { label: 'Fighter Collections', category: 'fighter-collection' },
     secondaryCta: { label: 'Custom Gym Teamwear', view: 'gym-bulk' },
@@ -62,7 +62,7 @@ const HERO_SLIDES = [
       name: 'Islam Makhachev Custom Shorts',
       price: '₹1,300',
       rating: '4.96 ★ (210 reviews)',
-      img: 'https://mmastoreindia.com/wp-content/uploads/2026/07/47F2F46A-1C69-41BD-83DF-BE0B1D45CAC2-2-1-scaled-e1783942365374.jpg'
+      img: '/images/hero/featured-islam.jpg'
     }
   }
 ];

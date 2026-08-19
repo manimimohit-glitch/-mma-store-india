@@ -17,8 +17,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Bestseller",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_8147.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_2090-2-scaled.jpg"
+      "/images/products/jon-jones-front.jpg",
+      "/images/products/jon-jones-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Black / Cyan Lion", "Stealth Carbon"],
@@ -53,8 +53,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "UFC Champ Edition",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_5694.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_5703-2-scaled.jpg"
+      "/images/products/merab-front.jpg",
+      "/images/products/merab-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL"],
     colors: ["Georgian Black & White", "Classic Black"],
@@ -89,8 +89,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Flyweight King",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7966.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_5701-2-scaled.jpg"
+      "/images/products/pantoja-front.jpg",
+      "/images/products/pantoja-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL"],
     colors: ["Brazilian Green & Yellow", "Night Stealth"],
@@ -125,8 +125,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "P4P King",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/47F2F46A-1C69-41BD-83DF-BE0B1D45CAC2-2-1-scaled-e1783942365374.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_2387.jpg"
+      "/images/products/islam-front.jpg",
+      "/images/products/islam-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Emerald Dagestan", "Stealth Black"],
@@ -161,8 +161,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "SMESH Series",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7781.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_1501.jpg"
+      "/images/products/khamzat-front.jpg",
+      "/images/products/khamzat-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Crimson Wolf", "Charcoal"],
@@ -197,8 +197,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "BMF Edition",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7776.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_6245-1-scaled.jpg"
+      "/images/products/max-front.jpg",
+      "/images/products/max-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Hawaiian Floral Black", "Island Red"],
@@ -233,8 +233,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "CHAMA Edition",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/ChatGPT-Image-Jun-12-2026-02_47_27-PM.png",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_6334-scaled.jpg"
+      "/images/products/alex-pereira-front.png",
+      "/images/products/alex-pereira-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Brazilian Tribal Amber", "Stealth Carbon"],
@@ -269,8 +269,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Matador Edition",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_7780.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_9832-scaled.jpg"
+      "/images/products/ilia-front.jpg",
+      "/images/products/ilia-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Matador Crimson & Gold", "Matte Black"],
@@ -306,8 +306,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Top Seller",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3231.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3222.jpg"
+      "/images/products/rashguard-black-front.jpg",
+      "/images/products/rashguard-black-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
     sleeve: "long",
@@ -342,8 +342,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Pro Series",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3203.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_3204.jpg"
+      "/images/products/rashguard-white-front.jpg",
+      "/images/products/rashguard-white-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     sleeve: "long",
@@ -380,8 +380,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Official Walkout",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1449-2.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1447-2.jpg"
+      "/images/products/fusion-front.jpg",
+      "/images/products/fusion-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
     colors: ["Fusion Black", "Charcoal Gray"],
@@ -415,8 +415,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Champions Edition",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_2401-e1783941667861.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_2387.jpg"
+      "/images/products/zenith-tshirt-front.jpg",
+      "/images/products/islam-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Zenith Black & Gold", "White & Gold"],
@@ -450,8 +450,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Fighter Warmup",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1048.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1043.jpg"
+      "/images/products/adrenaline-jacket-front.jpg",
+      "/images/products/adrenaline-jacket-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Onyx Black & Red", "Stealth Gray"],
@@ -485,8 +485,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Official Podium",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_0805.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_0804-e1783956921288.jpg"
+      "/images/products/zenith-jacket-front.jpg",
+      "/images/products/zenith-jacket-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Black & Championship Gold", "Charcoal"],
@@ -520,8 +520,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Training Essential",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_6320-scaled.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/06/IMG_6301-scaled.jpg"
+      "/images/products/adrenaline-bw-front.jpg",
+      "/images/products/adrenaline-bw-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Black / White Contrast", "Pure White"],
@@ -555,8 +555,8 @@ export const PRODUCTS = [
     inStock: true,
     badge: "Cage Tested",
     images: [
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/D4B9B050-2065-4AA1-8080-7ADC56D034E1.jpg",
-      "https://mmastoreindia.com/wp-content/uploads/2026/07/IMG_1447.jpg"
+      "/images/products/adrenaline-shorts-front.jpg",
+      "/images/products/adrenaline-shorts-back.jpg"
     ],
     sizes: ["S", "M", "L", "XL", "2XL"],
     colors: ["Black / Red Adrenaline", "Carbon Black"],

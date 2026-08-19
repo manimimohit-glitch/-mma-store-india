@@ -82,7 +82,7 @@ export const OctagonStudioPromo = () => {
 
                 <div className="my-3 aspect-square rounded-xl overflow-hidden bg-[#0e0e14] border border-[#20202c]">
                   <img
-                    src="https://mmastoreindia.com/wp-content/uploads/2026/07/D4B9B050-2065-4AA1-8080-7ADC56D034E1.jpg"
+                    src="/images/hero/octagon-promo.jpg"
                     alt="Custom Sublimation Fightwear"
                     className="w-full h-full object-cover"
                   />
