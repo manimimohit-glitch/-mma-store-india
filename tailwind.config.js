@@ -37,8 +37,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
-        display: ['Cabinet Grotesk', 'Plus Jakarta Sans', 'sans-serif'],
+        sans: ['Montserrat Alternates', 'system-ui', 'sans-serif'],
+        display: ['Bebas Neue', 'Montserrat Alternates', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
       },
       backgroundImage: {
