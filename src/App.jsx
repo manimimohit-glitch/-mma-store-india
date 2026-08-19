@@ -10,6 +10,7 @@ import { ProductQuickView } from './components/shop/ProductQuickView';
 import { SizeCalculatorModal } from './components/size-guide/SizeCalculatorModal';
 import { CheckoutModal } from './components/checkout/CheckoutModal';
 import { OrderSuccessModal } from './components/checkout/OrderSuccessModal';
+import { CheckoutPage } from './components/checkout/CheckoutPage';
 
 // Views & Sections
 import { HeroBanner } from './components/home/HeroBanner';
@@ -58,6 +59,7 @@ const AppContent = () => {
         {activeView === 'shop' && <ProductCatalog />}
         {activeView === 'octagon-studio' && <OctagonStudio />}
         {activeView === 'gym-bulk' && <GymBulkPortal />}
+        {activeView === 'checkout' && <CheckoutPage />}
       </main>
 
       {/* Rich Footer */}

@@ -38,7 +38,7 @@ export const CartDrawer = () => {
     FREE_SHIPPING_THRESHOLD,
   } = useCart();
 
-  const { setIsCheckoutOpen } = useUI();
+  const { setIsCheckoutOpen, setCurrentView } = useUI();
   const [couponInput, setCouponInput] = useState('');
   const [couponFeedback, setCouponFeedback] = useState(null);
 
@@ -52,7 +52,7 @@ export const CartDrawer = () => {
 
   const handleCheckoutClick = () => {
     setIsCartOpen(false);
-    setIsCheckoutOpen(true);
+    setCurrentView('checkout');
   };
 
   const handleWhatsAppOrder = () => {
